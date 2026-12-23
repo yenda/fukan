@@ -349,7 +349,7 @@
  "nido/liveness-base"
  {:counters
   {:exit 1,
-   :answer "fdc85afe23e1b4e7",
+   :answer "5296cc1eb487739c",
    :queries 591,
    :rows 186909,
    :held 32,
@@ -404,4 +404,7 @@
     "a slot declared {:digest false} is in no digest, and Ns :requires is one: every namespace's digest is again what it was before :requires was extracted, so the liveness answers move by those and by Ns's own; nothing else moves"}
    {:fukan "8ed29700b026",
     :reason
-    "region prefixes are looked up: check holds the claimable relation, and region-claims' own digest moved"}]}}
+    "region prefixes are looked up: check holds the claimable relation, and region-claims' own digest moved"}
+   {:fukan "f43f21f4d5e9",
+    :reason
+    "clj-kondo 2026.12.07 also reports the calls inside some->>, so the digests of eight functions that use it move; no call is lost"}]}}
